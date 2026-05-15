@@ -48,8 +48,7 @@ I am a strategic operations professional specializing in bridging the gap betwee
 * **Technical Certification:** CompTIA Security+ ce (SY0-701) — ID: COMP001022977763
 * **Academic:** Diploma in Information Communication Technology (ICT)
 * **Privacy:** Specialist in Global Data Protection Standards (GDPR & International Privacy Acts)
-* [**View My Official CompTIA Security+ Certificate (PDF)**](./CompTIA_Security_Plus_Certificate.pdf)
+* [**View My Official CompTIA Security+ Certificate (PDF)**](./CompTIA Security+ ce certificate.pdf)
 
 ---
-*© 2026 SentinelIQ. Developed by Timothy Wala. Built with HTML5, Tailwind CSS, and JavaScript.*[CompTIA Security+ ce certificate.pdf](https://github.com/user-attachments/files/27799483/CompTIA.Security%2B.ce.certificate.pdf)
-
+*© 2026 SentinelIQ. Developed by Timothy Wala. Built with HTML5, Tailwind CSS, and JavaScript.*
